@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Nathasya Arum Fatih | Works</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&amp;family=Work+Sans:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-container": "#8ecea8",
+                    "surface-bright": "#fcf9f8",
+                    "on-tertiary-fixed": "#211b00",
+                    "on-tertiary-container": "#5b4e00",
+                    "surface-dim": "#dcd9d9",
+                    "primary-fixed-dim": "#94d4ae",
+                    "on-secondary-fixed-variant": "#134a70",
+                    "on-surface": "#1b1c1c",
+                    "surface-variant": "#e4e2e1",
+                    "primary": "#2b6a4a",
+                    "on-primary-fixed": "#002112",
+                    "on-primary": "#ffffff",
+                    "on-secondary-container": "#285a81",
+                    "on-tertiary-fixed-variant": "#534600",
+                    "background": "#fcf9f8",
+                    "on-background": "#1b1c1c",
+                    "surface-container-lowest": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed": "#f7e28a",
+                    "surface-container-high": "#eae7e7",
+                    "inverse-primary": "#94d4ae",
+                    "secondary": "#32628a",
+                    "error-container": "#ffdad6",
+                    "secondary-fixed-dim": "#9dcbf8",
+                    "secondary-fixed": "#cee5ff",
+                    "on-secondary": "#ffffff",
+                    "outline": "#707972",
+                    "primary-fixed": "#b0f1c9",
+                    "secondary-container": "#a2d1fe",
+                    "surface-container-highest": "#e4e2e1",
+                    "on-primary-fixed-variant": "#0c5134",
+                    "on-tertiary": "#ffffff",
+                    "surface-tint": "#2b6a4a",
+                    "surface": "#fcf9f8",
+                    "outline-variant": "#bfc9c0",
+                    "surface-container": "#f0eded",
+                    "on-error": "#ffffff",
+                    "inverse-on-surface": "#f3f0f0",
+                    "on-secondary-fixed": "#001d32",
+                    "on-primary-container": "#18593b",
+                    "tertiary-fixed-dim": "#dac671",
+                    "tertiary": "#6d5e12",
+                    "surface-container-low": "#f6f3f2",
+                    "on-surface-variant": "#404942",
+                    "error": "#ba1a1a",
+                    "tertiary-container": "#d4c06b",
+                    "inverse-surface": "#303030"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "container-max": "1120px",
+                    "base": "8px",
+                    "margin-mobile": "24px",
+                    "gutter": "24px",
+                    "margin-desktop": "80px"
+            },
+            "fontFamily": {
+                    "display-lg": ["Bricolage Grotesque"],
+                    "headline-lg-mobile": ["Bricolage Grotesque"],
+                    "headline-lg": ["Bricolage Grotesque"],
+                    "body-md": ["Work Sans"],
+                    "label-md": ["Work Sans"]
+            },
+            "fontSize": {
+                    "display-lg": ["72px", {"lineHeight": "80px", "letterSpacing": "-0.04em", "fontWeight": "800"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "34px", "fontWeight": "700"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                    "body-md": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #fcf9f8;
+            font-family: 'Work Sans', sans-serif;
+            overflow-x: hidden;
+            opacity: 0;
+            transition: opacity 0.5s ease-in-out;
+        }
+        body.loaded {
+            opacity: 1;
+        }
+        html, body, a, button, input, textarea, select, iframe {
+            cursor: none !important;
+        }
+        
+        .scallop-header {
+            mask-image: radial-gradient(circle at 20px 0, transparent 20px, white 21px);
+            mask-size: 40px 100%;
+        }
+
+        .neo-brutalism-card {
+            border: 3px solid #1b1c1c;
+            box-shadow: 6px 6px 0px 0px #1b1c1c;
+            transition: all 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .neo-brutalism-card:hover {
+            transform: translate(-4px, -4px);
+            box-shadow: 10px 10px 0px 0px #1b1c1c;
+        }
+
+        .featured-border {
+            border: 3px solid #1b1c1c;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 8px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #f0eded;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #2b6a4a;
+            border-radius: 10px;
+        }
+        
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+
+        .filter-btn.filter-all { background-color: #bbf7d0 !important; color: #1b1c1c; }
+        .filter-btn.filter-uiux { background-color: #ffd1dc !important; color: #1b1c1c; }
+        .filter-btn.filter-graphic { background-color: #bfdbfe !important; color: #1b1c1c; }
+        .filter-btn.filter-data { background-color: #e9d5ff !important; color: #1b1c1c; }
+        .active-filter {
+            box-shadow: 6px 6px 0px 0px #1b1c1c !important;
+            transform: translate(-4px, -4px) !important;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body class="bg-surface-bright text-on-surface relative">
+<!-- Custom Paw Cursor -->
+<div id="paw-cursor" class="pointer-events-none fixed z-[9999] w-6 h-6 text-[#bfdbfe] transition-transform duration-75 ease-out select-none pointer-events-none" style="transform: translate(-50%, -50%); display: none;">
+    <span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">pets</span>
+</div>
+<!-- Background Doodles -->
+<div class="absolute inset-0 pointer-events-none overflow-hidden z-[-1] select-none opacity-80">
+    <!-- Star Doodles -->
+    <span class="material-symbols-outlined absolute text-primary/30 text-5xl left-[5%] top-[10%] rotate-12">star</span>
+    <span class="material-symbols-outlined absolute text-secondary/30 text-4xl right-[8%] top-[18%] -rotate-12">star</span>
+    <span class="material-symbols-outlined absolute text-tertiary/30 text-6xl left-[12%] top-[35%] rotate-45">star</span>
+    <span class="material-symbols-outlined absolute text-primary/30 text-4xl right-[15%] top-[45%] -rotate-6">star</span>
+    <span class="material-symbols-outlined absolute text-secondary/30 text-5xl left-[8%] top-[60%] rotate-12">star</span>
+    <span class="material-symbols-outlined absolute text-tertiary/30 text-4xl right-[10%] top-[75%] -rotate-45">star</span>
+    <span class="material-symbols-outlined absolute text-primary/30 text-6xl left-[6%] top-[88%] rotate-12">star</span>
+
+    <!-- Paw Doodles -->
+    <span class="material-symbols-outlined absolute text-secondary/30 text-4xl left-[15%] top-[15%] -rotate-12" style="font-variation-settings: 'FILL' 1">pets</span>
+    <span class="material-symbols-outlined absolute text-tertiary/30 text-5xl right-[5%] top-[28%] rotate-12" style="font-variation-settings: 'FILL' 1">pets</span>
+    <span class="material-symbols-outlined absolute text-primary/30 text-4xl left-[4%] top-[48%] -rotate-45" style="font-variation-settings: 'FILL' 1">pets</span>
+    <span class="material-symbols-outlined absolute text-secondary/30 text-5xl right-[12%] top-[58%] rotate-6" style="font-variation-settings: 'FILL' 1">pets</span>
+    <span class="material-symbols-outlined absolute text-tertiary/30 text-4xl left-[14%] top-[72%] -rotate-12" style="font-variation-settings: 'FILL' 1">pets</span>
+    <span class="material-symbols-outlined absolute text-primary/30 text-5xl right-[6%] top-[82%] rotate-45" style="font-variation-settings: 'FILL' 1">pets</span>
+    <span class="material-symbols-outlined absolute text-secondary/30 text-4xl left-[10%] top-[92%] -rotate-6" style="font-variation-settings: 'FILL' 1">pets</span>
+</div>
+<!-- Top Navigation Bar -->
+<header class="w-full py-6 border-b-4 border-on-background bg-background sticky top-0 z-50">
+<nav class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop flex items-center justify-between relative">
+<a href="index.html" class="font-display-lg text-3xl text-primary leading-none cursor-pointer">nat's<br>folio</a>
+<div class="hidden md:flex items-center gap-10 font-label-md">
+<a class="hover:text-primary transition-colors" href="index.html">Home</a>
+<a class="hover:text-primary transition-colors" href="about.html">About</a>
+<a class="text-primary font-bold transition-colors" href="works.html">Project</a>
+<a class="hover:text-primary transition-colors" href="skills.html">Skills</a>
+<a class="hover:text-primary transition-colors" href="contact.html">Contact</a>
+</div>
+<div class="flex items-center gap-4">
+<a href="contact.html" class="hidden md:flex bg-white text-[#1b1c1c] border border-[#1b1c1c] hover:bg-[#f0eded] font-bold px-6 py-3 rounded-xl items-center gap-2 transition-all duration-200">
+                🟢 Available for work <span class="material-symbols-outlined">arrow_outward</span>
+</a>
+<button id="mobile-menu-btn" class="md:hidden neo-brutal-btn bg-white p-2 rounded-xl flex items-center justify-center">
+    <span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+<!-- Mobile Menu Dropdown -->
+<div id="mobile-menu" class="hidden md:hidden absolute top-20 left-0 right-0 bg-background border-4 border-on-background p-6 rounded-3xl mx-margin-mobile shadow-[8px_8px_0px_0px_#1b1c1c] z-50 flex flex-col gap-4 font-label-md">
+<a class="hover:text-primary transition-colors py-2" href="index.html">Home</a>
+<a class="hover:text-primary transition-colors py-2" href="about.html">About</a>
+<a class="text-primary font-bold transition-colors py-2" href="works.html">Project</a>
+<a class="hover:text-primary transition-colors py-2" href="skills.html">Skills</a>
+<a class="hover:text-primary transition-colors py-2" href="contact.html">Contact</a>
+<hr class="border-on-background/10 my-2">
+<a href="contact.html" class="bg-white text-[#1b1c1c] border border-[#1b1c1c] hover:bg-[#f0eded] font-bold px-6 py-3 rounded-xl flex items-center justify-center gap-2 transition-all duration-200">
+    🟢 Available for work <span class="material-symbols-outlined">arrow_outward</span>
+</a>
+</div>
+</nav>
+</header>
+<main class="max-w-container-max mx-auto px-6 md:px-margin-desktop py-12">
+<!-- Header Section -->
+<section class="relative mb-8">
+<div class="absolute -top-12 -left-12 opacity-10">
+<span class="material-symbols-outlined text-[120px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<h1 class="font-display-lg text-display-lg mb-4 relative z-10">Digital <br/>Crafting Studio</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">
+                A playful exploration of UI/UX, static compositions, and motion design. Each project is a new sticker in my digital scrapbook of experiences.
+            </p>
+</section>
+<!-- Filters -->
+<section class="mb-12 flex flex-wrap items-center gap-4">
+<button class="filter-btn filter-all active-filter px-6 py-2 rounded-full border-2 border-on-surface font-label-md bg-surface-bright transition-all" onclick="filterProjects('all')">All Works</button>
+<button class="filter-btn filter-uiux px-6 py-2 rounded-full border-2 border-on-surface font-label-md bg-surface-bright transition-all" onclick="filterProjects('uiux')">UI/UX Design</button>
+<button class="filter-btn filter-graphic px-6 py-2 rounded-full border-2 border-on-surface font-label-md bg-surface-bright transition-all" onclick="filterProjects('graphic')">Graphic Design</button>
+<button class="filter-btn filter-data px-6 py-2 rounded-full border-2 border-on-surface font-label-md bg-surface-bright transition-all" onclick="filterProjects('data')">Data Visualize</button>
+</section>
+<!-- Projects Grid -->
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Project Card 1: UI/UX (Minion Barbershop) -->
+<div class="project-card uiux flex flex-col bg-primary-container rounded-3xl neo-brutalism-card overflow-hidden group">
+<div class="aspect-[16/10] w-full border-b-4 border-on-background overflow-hidden bg-white">
+<img alt="Minion Barbershop" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQ4U2CE6QBgH8Gsibth0eYliW7GZnjaXRHz3FPLwsweqhOgqDtrmPvM7c9kU3aenGHKSmg6GoeT5aoQQbL9O4ifTYt9QSgfCPTcvpiRVfEfgiA_DfyXUL6tL1nI1YevbJsyorTXVyl7R9--fANTSVTydOXmtOhHdwVrCy16SoAn18p5LnrNFXfdwWDwTgHd4mXznd819qivOg4CIYQj6_TXP52ZKjPZMa-iNLersYYJ26GpJH7K8glOo87Heuag5upJHf7ONakHaGtkw"/>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<span class="inline-block bg-[#bbf7d0] text-on-surface text-xs font-label-md px-3 py-1 rounded-full border border-on-surface mb-3 self-start font-bold">UI/UX Design</span>
+<h3 class="font-headline-lg text-xl mb-2 text-on-primary-container">Minion Barbershop</h3>
+<p class="font-body-md text-sm text-on-primary-container/85 mb-4 flex-grow">A booking and management platform designed specifically for Minion Barbershop to streamline appointment scheduling, manage stylist queues, and deliver a seamless scheduling experience.</p>
+</div>
+</div>
+
+<!-- Project Card 2: UI/UX (HIMKA) -->
+<div class="project-card uiux flex flex-col bg-secondary-container rounded-3xl neo-brutalism-card overflow-hidden group">
+<div class="aspect-[16/10] w-full border-b-4 border-on-background overflow-hidden bg-white">
+<img alt="HIMKA" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZutqAg4oh56dmeh372eOvZwDFUsxuHZ4DtFXoKqXA_eLhHk9sIX6wwzXDz3NXTeWC2cUtV6RsnmeJB932AENJ-1v2nJ6GSL1GcB_BQKymDZQUzLi-KwZdCowsJv4kjv1fnhnzYxWw-hVfGQFEFMTEXbKEVilf0cA8a_tqYt4jF11O2ZQjoV6e6KSMVYqRnymq51TIusFxgWpqD3v7LklF-whTD8z3wcE9zFG_nB9rVK3iSZSXPrCx5EFc68d92Fp8cx_AkSfYPcxPyw"/>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<span class="inline-block bg-[#ffd1dc] text-on-surface text-xs font-label-md px-3 py-1 rounded-full border border-on-surface mb-3 self-start font-bold">UI/UX Design</span>
+<h3 class="font-headline-lg text-xl mb-2 text-on-secondary-container">HIMKA</h3>
+<p class="font-body-md text-sm text-on-secondary-container/85 mb-4 flex-grow">A centralized digital hub for the Chemistry Student Association serving as a company profile and community portal with databases and event schedules.</p>
+</div>
+</div>
+
+<!-- Project Card 3: UI/UX (Cakrawala Ngijang Yuk!) -->
+<div class="project-card uiux flex flex-col bg-[#fef08a]/30 rounded-3xl neo-brutalism-card overflow-hidden group">
+<div class="aspect-[16/10] w-full border-b-4 border-on-background overflow-hidden bg-white">
+<img alt="Cakrawala Ngijang Yuk!" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1Z6XW9qoTdpJF345DPK3umI53FcVPJZvW55qCUFP_OXP953dP9jWLAYcPKJ5ESbVs6HPO_GnhySsc3_Zk95UMLAW2cOD5oHetBvEoLxd5ODp9inaEGdLAM10aEyRgze26x_Yy1kk_JuUtuAZD8TYDO75Jr9N7hadtth_uSN-PCzgKU6XN2b2pWDDYoWxbNBDufummWVLrMbJ_fg-g29GvSrHUJOaBhBv1FJrk3nth1aAkIoys-_X5B_I-9Jc0Y0EUQQR-zGFn6UaK5g"/>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<span class="inline-block bg-[#fef08a] text-on-surface text-xs font-label-md px-3 py-1 rounded-full border border-on-surface mb-3 self-start font-bold">UI/UX Design</span>
+<h3 class="font-headline-lg text-xl mb-2 text-on-tertiary-container">Cakrawala Ngijang Yuk!</h3>
+<p class="font-body-md text-sm text-on-tertiary-container/85 mb-4 flex-grow">An interactive, visual-heavy tourism web application designed to guide travelers through local attractions and itineraries in Kota Kijang.</p>
+</div>
+</div>
+
+<!-- Project Card 4: Data Visualize (BPS Employee KPI Dashboard) -->
+<div class="project-card data flex flex-col bg-[#e9d5ff]/30 rounded-3xl neo-brutalism-card overflow-hidden group">
+<div class="aspect-[16/10] w-full border-b-4 border-on-background overflow-hidden bg-white">
+<img alt="BPS Employee KPI Dashboard" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="dashboard_kpi.png"/>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<span class="inline-block bg-[#e9d5ff] text-on-surface text-xs font-label-md px-3 py-1 rounded-full border border-on-surface mb-3 self-start font-bold">Data Visualize</span>
+<h3 class="font-headline-lg text-xl mb-2">BPS KPI Employee Dashboard</h3>
+<p class="font-body-md text-sm text-on-surface-variant mb-4 flex-grow">An interactive performance monitoring dashboard developed for Badan Pusat Statistik (BPS) to track Key Performance Indicators (KPIs) of employees across all regional work units in Kepulauan Riau.</p>
+</div>
+</div>
+
+<!-- Project Card 5: Data Visualize (Image Histogram Matcher) -->
+<div class="project-card data flex flex-col bg-[#ffd1dc]/30 rounded-3xl neo-brutalism-card overflow-hidden group">
+<div class="aspect-[16/10] w-full border-b-4 border-on-background overflow-hidden bg-white">
+<img alt="Image Histogram Matcher" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="histogram_matching.png"/>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<span class="inline-block bg-[#ffd1dc] text-on-surface text-xs font-label-md px-3 py-1 rounded-full border border-on-surface mb-3 self-start font-bold">Data Visualize</span>
+<h3 class="font-headline-lg text-xl mb-2">Image Histogram Matcher</h3>
+<p class="font-body-md text-sm text-on-surface-variant mb-4 flex-grow">A digital image processing utility designed to adjust the contrast and light distribution of a source image using histogram specifications from a reference image.</p>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="mt-32 mb-20 bg-primary rounded-3xl p-12 text-center text-white relative overflow-hidden">
+<div class="absolute top-0 right-0 p-8 opacity-20 rotate-12">
+<span class="material-symbols-outlined text-[160px]" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+<div class="relative z-10 max-w-xl mx-auto">
+<h2 class="font-display-lg text-4xl mb-6">Let's create something whimsically wonderful together!</h2>
+<p class="font-body-md mb-8 text-primary-fixed">Currently available for freelance projects and full-time creative roles. Let's talk about your next big idea.</p>
+<a href="contact.html" class="inline-block bg-white text-primary px-8 py-4 rounded-full font-bold text-lg neo-brutalism-card hover:bg-[#fef08a] hover:text-[#1b1c1c] transition-colors">
+                    Send a Magic Message
+</a>
+</div>
+</section>
+</main>
+<!-- Footer Section -->
+<footer class="bg-surface-container-low py-16 border-t-4 border-on-background mt-20">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12 pb-12 border-b border-on-background/10">
+    <!-- Left Column: Branding -->
+    <div class="md:col-span-5 space-y-4">
+        <div class="font-display-lg text-4xl text-primary leading-none">nat's folio<span class="text-[#ffd1dc] ml-1">✦</span></div>
+        <p class="text-on-surface-variant font-medium text-lg max-w-sm">Let's create something meaningful. A visual storyteller and designer bridging the gap between logic and whimsy.</p>
+        <div class="flex items-center gap-2 text-primary font-bold text-lg">
+            <span class="material-symbols-outlined">mail</span>
+            <a href="mailto:nathasyaarumfatih@gmail.com" class="hover:underline">nathasyaarumfatih@gmail.com</a>
+        </div>
+    </div>
+    
+    <!-- Middle Column: Quick Links -->
+    <div class="md:col-span-3 space-y-4">
+        <h4 class="font-display-lg text-xl uppercase tracking-wider text-on-surface">Explore</h4>
+        <div class="flex flex-col gap-3 font-label-md">
+            <a href="index.html" class="hover:text-primary transition-colors w-fit">Home</a>
+            <a href="about.html" class="hover:text-primary transition-colors w-fit">About</a>
+            <a href="works.html" class="hover:text-primary transition-colors w-fit">Project</a>
+            <a href="skills.html" class="hover:text-primary transition-colors w-fit">Skills</a>
+            <a href="contact.html" class="hover:text-primary transition-colors w-fit">Contact</a>
+        </div>
+    </div>
+    
+    <!-- Right Column: Connect / Socials -->
+    <div class="md:col-span-4 space-y-4">
+        <h4 class="font-display-lg text-xl uppercase tracking-wider text-on-surface">Connect</h4>
+        <p class="text-on-surface-variant font-medium">Follow my journey across the web.</p>
+        <div class="flex items-center gap-4">
+            <a class="w-12 h-12 bg-white border-2 border-on-background rounded-xl flex items-center justify-center hover:bg-secondary-container transition-colors shadow-[4px_4px_0px_0px_#1b1c1c] hover:translate-x-[-2px] hover:translate-y-[-2px] hover:shadow-[6px_6px_0px_0px_#1b1c1c] active:translate-x-[2px] active:translate-y-[2px] active:shadow-[2px_2px_0px_0px_#1b1c1c] transition-all" href="https://linkedin.com/in/n4thasya" target="_blank" rel="noopener noreferrer">
+                <svg class="w-6 h-6 fill-current text-on-background" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+            </a>
+            <a class="w-12 h-12 bg-white border-2 border-on-background rounded-xl flex items-center justify-center hover:bg-error-container transition-colors shadow-[4px_4px_0px_0px_#1b1c1c] hover:translate-x-[-2px] hover:translate-y-[-2px] hover:shadow-[6px_6px_0px_0px_#1b1c1c] active:translate-x-[2px] active:translate-y-[2px] active:shadow-[2px_2px_0px_0px_#1b1c1c] transition-all" href="https://instagram.com/n4thasya" target="_blank" rel="noopener noreferrer">
+                <svg class="w-6 h-6 fill-current text-on-background" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a class="w-12 h-12 bg-white border-2 border-on-background rounded-xl flex items-center justify-center hover:bg-primary-container transition-colors shadow-[4px_4px_0px_0px_#1b1c1c] hover:translate-x-[-2px] hover:translate-y-[-2px] hover:shadow-[6px_6px_0px_0px_#1b1c1c] active:translate-x-[2px] active:translate-y-[2px] active:shadow-[2px_2px_0px_0px_#1b1c1c] transition-all" href="mailto:nathasyaarumfatih@gmail.com">
+                <svg class="w-6 h-6 fill-current text-on-background" viewBox="0 0 24 24"><path d="M0 3v18h24v-18h-24zm6.623 7.929l-4.623 5.712v-9.458l4.623 3.746zm-4.141-5.929h19.036l-9.518 7.718-9.518-7.718zm14.895 5.929l4.623-3.746v9.458l-4.623-5.712zm-8.859 1.096l2.000 1.621 2.000-1.621 5.285 6.533h-14.570l5.285-6.533z"/></svg>
+            </a>
+            <a class="w-12 h-12 bg-white border-2 border-on-background rounded-xl flex items-center justify-center hover:bg-tertiary-container transition-colors shadow-[4px_4px_0px_0px_#1b1c1c] hover:translate-x-[-2px] hover:translate-y-[-2px] hover:shadow-[6px_6px_0px_0px_#1b1c1c] active:translate-x-[2px] active:translate-y-[2px] active:shadow-[2px_2px_0px_0px_#1b1c1c] transition-all" href="https://github.com/n4thasya" target="_blank" rel="noopener noreferrer">
+                <svg class="w-6 h-6 fill-current text-on-background" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+            </a>
+        </div>
+    </div>
+</div>
+
+<div class="pt-8 flex flex-col md:flex-row justify-between items-center gap-6 text-sm text-on-surface-variant font-medium">
+    <p class="">© 2026 nat's folio. All rights reserved.</p>
+    <div class="flex gap-8">
+        <a class="hover:text-primary transition-colors" href="#">Privacy Policy</a>
+        <a class="hover:text-primary transition-colors" href="#">Terms of Use</a>
+    </div>
+</div>
+</div>
+</footer>
+<!-- Interaction Script -->
+<script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (mobileMenuBtn && mobileMenu) {
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+                const icon = mobileMenuBtn.querySelector('.material-symbols-outlined');
+                if (icon) {
+                    icon.textContent = mobileMenu.classList.contains('hidden') ? 'menu' : 'close';
+                }
+            });
+        }
+
+        function filterProjects(category) {
+            const cards = document.querySelectorAll('.project-card');
+            const buttons = document.querySelectorAll('.filter-btn');
+            
+            // Update buttons
+            buttons.forEach(btn => {
+                btn.classList.remove('active-filter');
+                if (category === 'all' && btn.innerText.includes('All')) {
+                    btn.classList.add('active-filter');
+                } else if (btn.innerText.toLowerCase().includes(category === 'data' ? 'data' : category)) {
+                    btn.classList.add('active-filter');
+                }
+            });
+
+            // Filter cards
+            cards.forEach(card => {
+                card.style.transition = 'all 0.4s ease';
+                if (category === 'all' || card.classList.contains(category)) {
+                    card.style.display = 'flex';
+                    setTimeout(() => {
+                        card.style.opacity = '1';
+                        card.style.transform = 'scale(1)';
+                    }, 10);
+                } else {
+                    card.style.opacity = '0';
+                    card.style.transform = 'scale(0.9)';
+                    setTimeout(() => {
+                        card.style.display = 'none';
+                    }, 400);
+                }
+            });
+        }
+
+        // Simple mouse trail effect for atmospheric whimsical touch
+        document.addEventListener('mousemove', (e) => {
+            if (Math.random() > 0.95) {
+                const star = document.createElement('span');
+                star.className = 'material-symbols-outlined absolute pointer-events-none text-primary/20 transition-all duration-1000';
+                star.style.left = e.pageX + 'px';
+                star.style.top = e.pageY + 'px';
+                star.style.fontSize = (Math.random() * 20 + 10) + 'px';
+                star.innerHTML = 'star';
+                star.style.fontVariationSettings = "'FILL' 1";
+                document.body.appendChild(star);
+                
+                setTimeout(() => {
+                    star.style.transform = `translateY(${(Math.random() - 0.5) * 100}px) rotate(${Math.random() * 360}deg)`;
+                    star.style.opacity = '0';
+                }, 10);
+                
+                setTimeout(() => {
+                    star.remove();
+                }, 1000);
+            }
+        });
+
+        // Smooth page load transition
+        window.addEventListener('DOMContentLoaded', () => {
+            document.body.classList.add('loaded');
+        });
+
+        // Custom Paw Cursor movement
+        const pawCursor = document.getElementById('paw-cursor');
+        if (pawCursor) {
+            document.addEventListener('mousemove', (e) => {
+                pawCursor.style.display = 'block';
+                pawCursor.style.left = e.clientX + 'px';
+                pawCursor.style.top = e.clientY + 'px';
+            });
+            document.querySelectorAll('a, button, input, textarea, select, iframe').forEach(el => {
+                el.addEventListener('mouseenter', () => {
+                    pawCursor.style.transform = 'translate(-50%, -50%) scale(1.5)';
+                });
+                el.addEventListener('mouseleave', () => {
+                    pawCursor.style.transform = 'translate(-50%, -50%) scale(1)';
+                });
+            });
+        }
+    </script>
+</body></html>
